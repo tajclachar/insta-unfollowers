@@ -9,7 +9,7 @@ Insta Unfollowers is a command-line tool that can be used to find the Instagram 
 <img src="assets/demo.png" alt="Example output" width="600">
 
 ## How it Works
-Instagram allows users to download a copy of their following and followers list as HTML files. This tool reads the provided files and prints every account that isn't following the user back. This list is also saved as a txt file in your current folder.
+Instagram allows users to download a copy of their following and followers list as HTML files. This tool reads the provided files and prints your following stats and every account that isn't following the user back. This list is also saved as a txt file in your current folder (if you choose to do so)
 
 ## Installation
 Requires Python 3.10+ and [pipx](https://pipx.pypa.io).
@@ -51,7 +51,7 @@ When asked for the folder, enter `example_export`.
 insta-unfollowers
 ```
 
-When asked for the path, drag the unzipped folder into the terminal and press enter. Alternatively you can paste the file path into the terminal. The results will print in the terminal and will also be saved (if you woudl like) to `not_following_you_back.txt` in your current folder.
+When asked for the path, drag the unzipped folder into the terminal and press enter. Alternatively you can paste the file path into the terminal. The results will print in the terminal and will also be saved (if you would like) to `not_following_back.txt` in your current folder.
 
 ## Privacy
 Runs entirely on your own computer (local), so nothing is uploaded anywhere
@@ -61,3 +61,8 @@ Instagram can and has changed its export format which could break the parsing.
 
 ## License
 MIT
+
+## CS5002 Final Project
+`src/cs5002.ipynb` uses this tool's sets to demonstrate discrete math: set operations, logic and De Morgan's Law, inclusion-exclusion, Cartesian products, and probability.
+
+[Open in Colab](https://colab.research.google.com/drive/1jF1XwdfsoQOvTCVgYUIwSDewRVKevV0M?usp=sharing). Run all cells and it downloads everything it needs.
